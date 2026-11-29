@@ -1,0 +1,88 @@
+{
+ "date": "2026-11-28",
+ "status": "HEALTHY",
+ "generated_at": "2026-11-29T08:47:51Z",
+ "summary": {
+  "games": 5,
+  "measured": 5,
+  "median_min": 4.1,
+  "max_min": 4.22,
+  "within_10": 5,
+  "post_tip_rows": 0,
+  "missing": 0,
+  "freeze_violations": 0,
+  "espn_ml_share": 1.0
+ },
+ "games": [
+  {
+   "date": "2026-11-28",
+   "game": "ORL@WAS",
+   "listed_tip": "2026-11-28T22:00Z",
+   "captures": 40,
+   "first_capture_h": 19.42,
+   "last_written_min": 0.75,
+   "last_observed_min": 0.75,
+   "post_tip_rows": 0,
+   "espn_rows": 40,
+   "espn_ml_rows": 40,
+   "freeze_violations": [],
+   "tip": "2026-11-28T22:11:34Z"
+  },
+  {
+   "date": "2026-11-28",
+   "game": "BKN@CHA",
+   "listed_tip": "2026-11-28T23:00Z",
+   "captures": 41,
+   "first_capture_h": 20.41,
+   "last_written_min": 3.15,
+   "last_observed_min": 3.15,
+   "post_tip_rows": 0,
+   "espn_rows": 41,
+   "espn_ml_rows": 41,
+   "freeze_violations": [],
+   "tip": "2026-11-28T23:10:46Z"
+  },
+  {
+   "date": "2026-11-28",
+   "game": "IND@CHI",
+   "listed_tip": "2026-11-29T01:00Z",
+   "captures": 51,
+   "first_capture_h": 22.4,
+   "last_written_min": 4.1,
+   "last_observed_min": 4.1,
+   "post_tip_rows": 0,
+   "espn_rows": 44,
+   "espn_ml_rows": 44,
+   "freeze_violations": [],
+   "tip": "2026-11-29T01:10:13Z"
+  },
+  {
+   "date": "2026-11-28",
+   "game": "OKC@MIL",
+   "listed_tip": "2026-11-29T01:00Z",
+   "captures": 50,
+   "first_capture_h": 22.4,
+   "last_written_min": 4.22,
+   "last_observed_min": 4.22,
+   "post_tip_rows": 0,
+   "espn_rows": 45,
+   "espn_ml_rows": 45,
+   "freeze_violations": [],
+   "tip": "2026-11-29T01:10:20Z"
+  },
+  {
+   "date": "2026-11-28",
+   "game": "PHI@HOU",
+   "listed_tip": "2026-11-29T01:30Z",
+   "captures": 53,
+   "first_capture_h": 22.92,
+   "last_written_min": 4.12,
+   "last_observed_min": 4.12,
+   "post_tip_rows": 0,
+   "espn_rows": 45,
+   "espn_ml_rows": 45,
+   "freeze_violations": [],
+   "tip": "2026-11-29T01:41:12Z"
+  }
+ ]
+}
