@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-03",
+ "status": "HEALTHY",
+ "generated_at": "2026-12-04T08:38:00Z",
+ "summary": {
+  "games": 3,
+  "measured": 3,
+  "median_min": 3.3,
+  "max_min": 4.02,
+  "within_10": 3,
+  "post_tip_rows": 0,
+  "missing": 0,
+  "freeze_violations": 0,
+  "espn_ml_share": 1.0
+ },
+ "games": [
+  {
+   "date": "2026-12-03",
+   "game": "WAS@MIA",
+   "listed_tip": "2026-12-04T00:30Z",
+   "captures": 43,
+   "first_capture_h": 20.95,
+   "last_written_min": 4.02,
+   "last_observed_min": 4.02,
+   "post_tip_rows": 0,
+   "espn_rows": 42,
+   "espn_ml_rows": 42,
+   "freeze_violations": [],
+   "tip": "2026-12-04T00:41:18Z"
+  },
+  {
+   "date": "2026-12-03",
+   "game": "CLE@CHI",
+   "listed_tip": "2026-12-04T01:00Z",
+   "captures": 46,
+   "first_capture_h": 21.44,
+   "last_written_min": 2.07,
+   "last_observed_min": 2.07,
+   "post_tip_rows": 0,
+   "espn_rows": 44,
+   "espn_ml_rows": 44,
+   "freeze_violations": [],
+   "tip": "2026-12-04T01:10:21Z"
+  },
+  {
+   "date": "2026-12-03",
+   "game": "UTA@POR",
+   "listed_tip": "2026-12-04T03:00Z",
+   "captures": 49,
+   "first_capture_h": 23.45,
+   "last_written_min": 3.3,
+   "last_observed_min": 3.3,
+   "post_tip_rows": 0,
+   "espn_rows": 48,
+   "espn_ml_rows": 48,
+   "freeze_violations": [],
+   "tip": "2026-12-04T03:11:10Z"
+  }
+ ]
+}
