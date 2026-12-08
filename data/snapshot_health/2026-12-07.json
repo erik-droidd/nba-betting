@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-07",
+ "status": "HEALTHY",
+ "generated_at": "2026-12-08T07:42:56Z",
+ "summary": {
+  "games": 4,
+  "measured": 4,
+  "median_min": 2.91,
+  "max_min": 4.5,
+  "within_10": 4,
+  "post_tip_rows": 0,
+  "missing": 0,
+  "freeze_violations": 0,
+  "espn_ml_share": 1.0
+ },
+ "games": [
+  {
+   "date": "2026-12-07",
+   "game": "MIA@IND",
+   "listed_tip": "2026-12-08T00:00Z",
+   "captures": 50,
+   "first_capture_h": 21.93,
+   "last_written_min": 1.12,
+   "last_observed_min": 1.12,
+   "post_tip_rows": 0,
+   "espn_rows": 48,
+   "espn_ml_rows": 48,
+   "freeze_violations": [],
+   "tip": "2026-12-08T00:10:51Z"
+  },
+  {
+   "date": "2026-12-07",
+   "game": "CHA@TOR",
+   "listed_tip": "2026-12-08T00:30Z",
+   "captures": 51,
+   "first_capture_h": 22.45,
+   "last_written_min": 1.63,
+   "last_observed_min": 1.63,
+   "post_tip_rows": 0,
+   "espn_rows": 51,
+   "espn_ml_rows": 50,
+   "freeze_violations": [],
+   "tip": "2026-12-08T00:42:15Z"
+  },
+  {
+   "date": "2026-12-07",
+   "game": "BKN@CHI",
+   "listed_tip": "2026-12-08T01:00Z",
+   "captures": 55,
+   "first_capture_h": 22.92,
+   "last_written_min": 4.18,
+   "last_observed_min": 4.18,
+   "post_tip_rows": 0,
+   "espn_rows": 52,
+   "espn_ml_rows": 52,
+   "freeze_violations": [],
+   "tip": "2026-12-08T01:10:18Z"
+  },
+  {
+   "date": "2026-12-07",
+   "game": "GSW@NOP",
+   "listed_tip": "2026-12-08T01:00Z",
+   "captures": 50,
+   "first_capture_h": 22.93,
+   "last_written_min": 4.5,
+   "last_observed_min": 4.5,
+   "post_tip_rows": 0,
+   "espn_rows": 50,
+   "espn_ml_rows": 50,
+   "freeze_violations": [],
+   "tip": "2026-12-08T01:10:37Z"
+  }
+ ]
+}
