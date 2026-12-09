@@ -6,3 +6,5 @@
 {"game_date":"2026-12-08","home_team_abbr":"ATL","away_team_abbr":"BOS","source":"espn","timestamp":"2026-12-09T00:10:33","home_prob":0.35442449596188486,"spread":5.5,"over_under":217.5,"home_moneyline":171.0,"away_moneyline":-205.0,"game_id":null}
 {"game_date":"2026-12-08","home_team_abbr":"MEM","away_team_abbr":"SAS","source":"espn","timestamp":"2026-12-09T00:10:33","home_prob":0.23322653599698456,"spread":9.5,"over_under":216.5,"home_moneyline":312.0,"away_moneyline":-395.0,"game_id":null}
 {"game_date":"2026-12-08","home_team_abbr":"MEM","away_team_abbr":"SAS","source":"polymarket","timestamp":"2026-12-09T00:30:35","home_prob":0.215,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-08","home_team_abbr":"MEM","away_team_abbr":"SAS","source":"espn","timestamp":"2026-12-09T00:46:02","home_prob":0.23322653599698456,"spread":9.5,"over_under":217.5,"home_moneyline":312.0,"away_moneyline":-395.0,"game_id":null}
+{"game_date":"2026-12-08","home_team_abbr":"MEM","away_team_abbr":"SAS","source":"polymarket","timestamp":"2026-12-09T01:01:29","home_prob":0.215,"spread":null,"over_under":null,"game_id":null}
