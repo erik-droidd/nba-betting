@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-08",
+ "status": "HEALTHY",
+ "generated_at": "2026-12-09T05:46:26Z",
+ "summary": {
+  "games": 2,
+  "measured": 2,
+  "median_min": 2.9,
+  "max_min": 3.62,
+  "within_10": 2,
+  "post_tip_rows": 0,
+  "missing": 0,
+  "freeze_violations": 0,
+  "espn_ml_share": 1.0
+ },
+ "games": [
+  {
+   "date": "2026-12-08",
+   "game": "BOS@ATL",
+   "listed_tip": "2026-12-09T00:00Z",
+   "captures": 50,
+   "first_capture_h": 23.02,
+   "last_written_min": 2.18,
+   "last_observed_min": 2.18,
+   "post_tip_rows": 0,
+   "espn_rows": 48,
+   "espn_ml_rows": 48,
+   "freeze_violations": [],
+   "tip": "2026-12-09T00:12:44Z"
+  },
+  {
+   "date": "2026-12-08",
+   "game": "SAS@MEM",
+   "listed_tip": "2026-12-09T02:30Z",
+   "captures": 58,
+   "first_capture_h": 25.61,
+   "last_written_min": 3.62,
+   "last_observed_min": 3.62,
+   "post_tip_rows": 0,
+   "espn_rows": 54,
+   "espn_ml_rows": 54,
+   "freeze_violations": [],
+   "tip": "2026-12-09T02:48:15Z"
+  }
+ ]
+}
