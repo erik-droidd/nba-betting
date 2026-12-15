@@ -362,3 +362,8 @@
 {"game_date":"2026-12-15","home_team_abbr":"CLE","away_team_abbr":"SAS","source":"polymarket","timestamp":"2026-12-15T23:25:03","home_prob":0.325,"spread":null,"over_under":null,"game_id":null}
 {"game_date":"2026-12-15","home_team_abbr":"CLE","away_team_abbr":"SAS","source":"espn","timestamp":"2026-12-15T23:25:03","home_prob":0.33948652662847445,"spread":5.5,"over_under":222.5,"home_moneyline":183.0,"away_moneyline":-220.0,"game_id":null}
 {"game_date":"2026-12-15","home_team_abbr":"POR","away_team_abbr":"DEN","source":"polymarket","timestamp":"2026-12-15T23:25:03","home_prob":0.455,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-15","home_team_abbr":"CLE","away_team_abbr":"SAS","source":"polymarket","timestamp":"2026-12-15T23:40:32","home_prob":0.365,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-15","home_team_abbr":"CLE","away_team_abbr":"SAS","source":"espn","timestamp":"2026-12-15T23:40:32","home_prob":0.3622219521089097,"spread":4.5,"over_under":222.5,"home_moneyline":165.0,"away_moneyline":-198.0,"game_id":null}
+{"game_date":"2026-12-15","home_team_abbr":"POR","away_team_abbr":"DEN","source":"espn","timestamp":"2026-12-15T23:40:32","home_prob":0.4592767894747398,"spread":2.5,"over_under":234.5,"home_moneyline":109.0,"away_moneyline":-129.0,"game_id":null}
+{"game_date":"2026-12-15","home_team_abbr":"CLE","away_team_abbr":"SAS","source":"espn","timestamp":"2026-12-15T23:55:58","home_prob":0.37212536375576216,"spread":4.5,"over_under":222.5,"home_moneyline":158.0,"away_moneyline":-189.0,"game_id":null}
+{"game_date":"2026-12-15","home_team_abbr":"POR","away_team_abbr":"DEN","source":"polymarket","timestamp":"2026-12-15T23:55:58","home_prob":0.455,"spread":null,"over_under":null,"game_id":null}
