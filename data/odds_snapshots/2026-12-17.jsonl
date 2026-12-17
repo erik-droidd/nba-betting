@@ -238,3 +238,8 @@
 {"game_date":"2026-12-17","home_team_abbr":"PHI","away_team_abbr":"DAL","source":"espn","timestamp":"2026-12-17T02:48:15","home_prob":null,"spread":-5.5,"over_under":224.5,"home_moneyline":null,"away_moneyline":null,"game_id":null}
 {"game_date":"2026-12-17","home_team_abbr":"DEN","away_team_abbr":"ATL","source":"polymarket","timestamp":"2026-12-17T02:48:15","home_prob":0.675,"spread":null,"over_under":null,"game_id":null}
 {"game_date":"2026-12-17","home_team_abbr":"DEN","away_team_abbr":"ATL","source":"espn","timestamp":"2026-12-17T02:48:15","home_prob":0.6797752808988764,"spread":-7.5,"over_under":232.5,"home_moneyline":-242.0,"away_moneyline":200.0,"game_id":null}
+{"game_date":"2026-12-17","home_team_abbr":"IND","away_team_abbr":"POR","source":"polymarket","timestamp":"2026-12-17T02:49:00","home_prob":0.435,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-17","home_team_abbr":"PHI","away_team_abbr":"DAL","source":"polymarket","timestamp":"2026-12-17T02:49:00","home_prob":0.705,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-17","home_team_abbr":"PHI","away_team_abbr":"DAL","source":"espn","timestamp":"2026-12-17T02:49:00","home_prob":null,"spread":-5.5,"over_under":224.5,"home_moneyline":null,"away_moneyline":null,"game_id":null}
+{"game_date":"2026-12-17","home_team_abbr":"DEN","away_team_abbr":"ATL","source":"polymarket","timestamp":"2026-12-17T02:49:00","home_prob":0.675,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-17","home_team_abbr":"DEN","away_team_abbr":"ATL","source":"espn","timestamp":"2026-12-17T02:49:00","home_prob":0.6711047709621176,"spread":-6.5,"over_under":232.5,"home_moneyline":-232.0,"away_moneyline":192.0,"game_id":null}
