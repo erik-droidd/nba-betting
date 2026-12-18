@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-17",
+ "status": "HEALTHY",
+ "generated_at": "2026-12-18T06:36:04Z",
+ "summary": {
+  "games": 3,
+  "measured": 3,
+  "median_min": 3.8,
+  "max_min": 3.9,
+  "within_10": 3,
+  "post_tip_rows": 0,
+  "missing": 0,
+  "freeze_violations": 0,
+  "espn_ml_share": 0.98
+ },
+ "games": [
+  {
+   "date": "2026-12-17",
+   "game": "POR@IND",
+   "listed_tip": "2026-12-18T00:00Z",
+   "captures": 45,
+   "first_capture_h": 21.37,
+   "last_written_min": 3.9,
+   "last_observed_min": 3.9,
+   "post_tip_rows": 0,
+   "espn_rows": 40,
+   "espn_ml_rows": 40,
+   "freeze_violations": [],
+   "tip": "2026-12-18T00:10:19Z"
+  },
+  {
+   "date": "2026-12-17",
+   "game": "DAL@PHI",
+   "listed_tip": "2026-12-18T00:00Z",
+   "captures": 44,
+   "first_capture_h": 21.37,
+   "last_written_min": 3.8,
+   "last_observed_min": 3.8,
+   "post_tip_rows": 0,
+   "espn_rows": 42,
+   "espn_ml_rows": 40,
+   "freeze_violations": [],
+   "tip": "2026-12-18T00:10:13Z"
+  },
+  {
+   "date": "2026-12-17",
+   "game": "ATL@DEN",
+   "listed_tip": "2026-12-18T02:00Z",
+   "captures": 47,
+   "first_capture_h": 23.37,
+   "last_written_min": 0.37,
+   "last_observed_min": 0.37,
+   "post_tip_rows": 0,
+   "espn_rows": 47,
+   "espn_ml_rows": 47,
+   "freeze_violations": [],
+   "tip": "2026-12-18T02:10:43Z"
+  }
+ ]
+}
