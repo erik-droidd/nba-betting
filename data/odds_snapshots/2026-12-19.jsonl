@@ -232,3 +232,7 @@
 {"game_date":"2026-12-19","home_team_abbr":"ATL","away_team_abbr":"ORL","source":"polymarket","timestamp":"2026-12-19T01:13:17","home_prob":0.635,"spread":null,"over_under":null,"game_id":null}
 {"game_date":"2026-12-19","home_team_abbr":"DAL","away_team_abbr":"CHI","source":"polymarket","timestamp":"2026-12-19T01:13:17","home_prob":0.635,"spread":null,"over_under":null,"game_id":null}
 {"game_date":"2026-12-19","home_team_abbr":"DEN","away_team_abbr":"LAL","source":"polymarket","timestamp":"2026-12-19T01:13:17","home_prob":0.695,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-19","home_team_abbr":"CHA","away_team_abbr":"POR","source":"polymarket","timestamp":"2026-12-19T01:13:56","home_prob":0.425,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-19","home_team_abbr":"ATL","away_team_abbr":"ORL","source":"polymarket","timestamp":"2026-12-19T01:13:56","home_prob":0.635,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-19","home_team_abbr":"DAL","away_team_abbr":"CHI","source":"polymarket","timestamp":"2026-12-19T01:13:56","home_prob":0.655,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-19","home_team_abbr":"DEN","away_team_abbr":"LAL","source":"polymarket","timestamp":"2026-12-19T01:13:56","home_prob":0.675,"spread":null,"over_under":null,"game_id":null}
