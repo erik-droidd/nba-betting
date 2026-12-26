@@ -32,3 +32,5 @@
 {"game_date":"2026-12-25","home_team_abbr":"MIN","away_team_abbr":"OKC","source":"espn","timestamp":"2026-12-26T01:12:11","home_prob":0.6082370668006027,"spread":-3.5,"over_under":223.5,"home_moneyline":-173.0,"away_moneyline":145.0,"game_id":null}
 {"game_date":"2026-12-25","home_team_abbr":"GSW","away_team_abbr":"DEN","source":"polymarket","timestamp":"2026-12-26T01:32:13","home_prob":0.375,"spread":null,"over_under":null,"game_id":null}
 {"game_date":"2026-12-25","home_team_abbr":"GSW","away_team_abbr":"DEN","source":"espn","timestamp":"2026-12-26T01:32:13","home_prob":0.37661050545094155,"spread":4.5,"over_under":235.5,"home_moneyline":155.0,"away_moneyline":-185.0,"game_id":null}
+{"game_date":"2026-12-25","home_team_abbr":"GSW","away_team_abbr":"DEN","source":"polymarket","timestamp":"2026-12-26T02:03:06","home_prob":0.405,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-25","home_team_abbr":"GSW","away_team_abbr":"DEN","source":"espn","timestamp":"2026-12-26T02:03:06","home_prob":0.4034723071280108,"spread":3.5,"over_under":237.5,"home_moneyline":138.0,"away_moneyline":-164.0,"game_id":null}
