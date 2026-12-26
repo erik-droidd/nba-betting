@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-25",
+ "status": "HEALTHY",
+ "generated_at": "2026-12-26T10:21:27Z",
+ "summary": {
+  "games": 5,
+  "measured": 5,
+  "median_min": 1.4,
+  "max_min": 2.57,
+  "within_10": 5,
+  "post_tip_rows": 0,
+  "missing": 0,
+  "freeze_violations": 0,
+  "espn_ml_share": 1.0
+ },
+ "games": [
+  {
+   "date": "2026-12-25",
+   "game": "SAS@NYK",
+   "listed_tip": "2026-12-25T17:00Z",
+   "captures": 50,
+   "first_capture_h": 37.44,
+   "last_written_min": 1.57,
+   "last_observed_min": 1.57,
+   "post_tip_rows": 0,
+   "espn_rows": 49,
+   "espn_ml_rows": 49,
+   "freeze_violations": [],
+   "tip": "2026-12-25T17:10:33Z"
+  },
+  {
+   "date": "2026-12-25",
+   "game": "MIA@BOS",
+   "listed_tip": "2026-12-25T19:30Z",
+   "captures": 56,
+   "first_capture_h": 40.09,
+   "last_written_min": 1.4,
+   "last_observed_min": 1.4,
+   "post_tip_rows": 0,
+   "espn_rows": 56,
+   "espn_ml_rows": 56,
+   "freeze_violations": [],
+   "tip": "2026-12-25T19:49:19Z"
+  },
+  {
+   "date": "2026-12-25",
+   "game": "PHI@LAL",
+   "listed_tip": "2026-12-25T22:00Z",
+   "captures": 67,
+   "first_capture_h": 42.48,
+   "last_written_min": 1.1,
+   "last_observed_min": 1.1,
+   "post_tip_rows": 0,
+   "espn_rows": 60,
+   "espn_ml_rows": 60,
+   "freeze_violations": [],
+   "tip": "2026-12-25T22:13:05Z"
+  },
+  {
+   "date": "2026-12-25",
+   "game": "OKC@MIN",
+   "listed_tip": "2026-12-26T01:00Z",
+   "captures": 84,
+   "first_capture_h": 45.48,
+   "last_written_min": 0.68,
+   "last_observed_min": 0.68,
+   "post_tip_rows": 0,
+   "espn_rows": 69,
+   "espn_ml_rows": 69,
+   "freeze_violations": [],
+   "tip": "2026-12-26T01:12:52Z"
+  },
+  {
+   "date": "2026-12-25",
+   "game": "DEN@GSW",
+   "listed_tip": "2026-12-26T03:30Z",
+   "captures": 73,
+   "first_capture_h": 48.0,
+   "last_written_min": 2.57,
+   "last_observed_min": 2.57,
+   "post_tip_rows": 0,
+   "espn_rows": 72,
+   "espn_ml_rows": 72,
+   "freeze_violations": [],
+   "tip": "2026-12-26T03:43:53Z"
+  }
+ ]
+}
