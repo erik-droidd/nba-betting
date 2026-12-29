@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-28",
+ "status": "HEALTHY",
+ "generated_at": "2026-12-29T09:36:28Z",
+ "summary": {
+  "games": 4,
+  "measured": 4,
+  "median_min": 0.57,
+  "max_min": 3.27,
+  "within_10": 4,
+  "post_tip_rows": 0,
+  "missing": 0,
+  "freeze_violations": 0,
+  "espn_ml_share": 1.0
+ },
+ "games": [
+  {
+   "date": "2026-12-28",
+   "game": "NOP@TOR",
+   "listed_tip": "2026-12-29T00:30Z",
+   "captures": 51,
+   "first_capture_h": 22.51,
+   "last_written_min": 0.28,
+   "last_observed_min": 0.28,
+   "post_tip_rows": 0,
+   "espn_rows": 51,
+   "espn_ml_rows": 51,
+   "freeze_violations": [],
+   "tip": "2026-12-29T00:42:26Z"
+  },
+  {
+   "date": "2026-12-28",
+   "game": "CLE@BOS",
+   "listed_tip": "2026-12-29T01:00Z",
+   "captures": 55,
+   "first_capture_h": 23.01,
+   "last_written_min": -0.3,
+   "last_observed_min": -0.3,
+   "post_tip_rows": 0,
+   "espn_rows": 53,
+   "espn_ml_rows": 53,
+   "freeze_violations": [],
+   "tip": "2026-12-29T01:12:44Z"
+  },
+  {
+   "date": "2026-12-28",
+   "game": "GSW@PHX",
+   "listed_tip": "2026-12-29T02:00Z",
+   "captures": 61,
+   "first_capture_h": 23.98,
+   "last_written_min": 0.87,
+   "last_observed_min": 0.87,
+   "post_tip_rows": 0,
+   "espn_rows": 56,
+   "espn_ml_rows": 56,
+   "freeze_violations": [],
+   "tip": "2026-12-29T02:10:41Z"
+  },
+  {
+   "date": "2026-12-28",
+   "game": "MIN@DEN",
+   "listed_tip": "2026-12-29T03:30Z",
+   "captures": 66,
+   "first_capture_h": 25.57,
+   "last_written_min": 3.27,
+   "last_observed_min": 3.27,
+   "post_tip_rows": 0,
+   "espn_rows": 58,
+   "espn_ml_rows": 58,
+   "freeze_violations": [],
+   "tip": "2026-12-29T03:45:57Z"
+  }
+ ]
+}
