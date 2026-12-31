@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-30",
+ "status": "HEALTHY",
+ "generated_at": "2026-12-31T08:16:24Z",
+ "summary": {
+  "games": 6,
+  "measured": 6,
+  "median_min": 1.29,
+  "max_min": 3.78,
+  "within_10": 6,
+  "post_tip_rows": 0,
+  "missing": 0,
+  "freeze_violations": 0,
+  "espn_ml_share": 1.0
+ },
+ "games": [
+  {
+   "date": "2026-12-30",
+   "game": "NOP@DET",
+   "listed_tip": "2026-12-31T00:00Z",
+   "captures": 51,
+   "first_capture_h": 20.43,
+   "last_written_min": -0.05,
+   "last_observed_min": -0.05,
+   "post_tip_rows": 0,
+   "espn_rows": 50,
+   "espn_ml_rows": 50,
+   "freeze_violations": [],
+   "tip": "2026-12-31T00:11:10Z"
+  },
+  {
+   "date": "2026-12-30",
+   "game": "WAS@TOR",
+   "listed_tip": "2026-12-31T00:30Z",
+   "captures": 57,
+   "first_capture_h": 20.95,
+   "last_written_min": 0.2,
+   "last_observed_min": 0.2,
+   "post_tip_rows": 0,
+   "espn_rows": 55,
+   "espn_ml_rows": 55,
+   "freeze_violations": [],
+   "tip": "2026-12-31T00:42:23Z"
+  },
+  {
+   "date": "2026-12-30",
+   "game": "BOS@CHI",
+   "listed_tip": "2026-12-31T01:00Z",
+   "captures": 53,
+   "first_capture_h": 21.42,
+   "last_written_min": 2.32,
+   "last_observed_min": 2.32,
+   "post_tip_rows": 0,
+   "espn_rows": 53,
+   "espn_ml_rows": 53,
+   "freeze_violations": [],
+   "tip": "2026-12-31T01:10:27Z"
+  },
+  {
+   "date": "2026-12-30",
+   "game": "PHI@PHX",
+   "listed_tip": "2026-12-31T02:00Z",
+   "captures": 60,
+   "first_capture_h": 22.42,
+   "last_written_min": 0.27,
+   "last_observed_min": 0.27,
+   "post_tip_rows": 0,
+   "espn_rows": 55,
+   "espn_ml_rows": 55,
+   "freeze_violations": [],
+   "tip": "2026-12-31T02:10:17Z"
+  },
+  {
+   "date": "2026-12-30",
+   "game": "NYK@UTA",
+   "listed_tip": "2026-12-31T02:00Z",
+   "captures": 59,
+   "first_capture_h": 22.45,
+   "last_written_min": 2.35,
+   "last_observed_min": 2.35,
+   "post_tip_rows": 0,
+   "espn_rows": 55,
+   "espn_ml_rows": 55,
+   "freeze_violations": [],
+   "tip": "2026-12-31T02:12:22Z"
+  },
+  {
+   "date": "2026-12-30",
+   "game": "HOU@GSW",
+   "listed_tip": "2026-12-31T03:00Z",
+   "captures": 67,
+   "first_capture_h": 23.43,
+   "last_written_min": 3.78,
+   "last_observed_min": 3.78,
+   "post_tip_rows": 0,
+   "espn_rows": 58,
+   "espn_ml_rows": 58,
+   "freeze_violations": [],
+   "tip": "2026-12-31T03:10:44Z"
+  }
+ ]
+}
