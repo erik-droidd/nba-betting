@@ -782,3 +782,9 @@
 {"game_date":"2026-12-31","home_team_abbr":"OKC","away_team_abbr":"MIA","source":"polymarket","timestamp":"2026-12-31T18:29:58","home_prob":0.555,"spread":null,"over_under":null,"game_id":null}
 {"game_date":"2026-12-31","home_team_abbr":"PHX","away_team_abbr":"NYK","source":"polymarket","timestamp":"2026-12-31T18:29:58","home_prob":0.445,"spread":null,"over_under":null,"game_id":null}
 {"game_date":"2026-12-31","home_team_abbr":"PHX","away_team_abbr":"NYK","source":"espn","timestamp":"2026-12-31T18:29:58","home_prob":0.448558885283451,"spread":2.5,"over_under":213.5,"home_moneyline":114.0,"away_moneyline":-135.0,"game_id":null}
+{"game_date":"2026-12-31","home_team_abbr":"IND","away_team_abbr":"ORL","source":"polymarket","timestamp":"2026-12-31T18:45:26","home_prob":0.535,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-31","home_team_abbr":"IND","away_team_abbr":"ORL","source":"espn","timestamp":"2026-12-31T18:45:26","home_prob":0.5407232105252603,"spread":-2.5,"over_under":217.5,"home_moneyline":-129.0,"away_moneyline":109.0,"game_id":null}
+{"game_date":"2026-12-31","home_team_abbr":"MIN","away_team_abbr":"DEN","source":"espn","timestamp":"2026-12-31T18:45:26","home_prob":0.4675324675324675,"spread":1.5,"over_under":230.5,"home_moneyline":105.0,"away_moneyline":-125.0,"game_id":null}
+{"game_date":"2026-12-31","home_team_abbr":"SAC","away_team_abbr":"BKN","source":"polymarket","timestamp":"2026-12-31T18:45:26","home_prob":0.355,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-31","home_team_abbr":"NOP","away_team_abbr":"LAL","source":"polymarket","timestamp":"2026-12-31T18:45:26","home_prob":0.175,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2026-12-31","home_team_abbr":"OKC","away_team_abbr":"MIA","source":"espn","timestamp":"2026-12-31T18:45:26","home_prob":0.5427435387673957,"spread":-2.5,"over_under":227.5,"home_moneyline":-130.0,"away_moneyline":110.0,"game_id":null}
