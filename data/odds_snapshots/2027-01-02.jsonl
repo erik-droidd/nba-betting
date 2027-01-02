@@ -666,3 +666,6 @@
 {"game_date":"2027-01-02","home_team_abbr":"PHX","away_team_abbr":"SAC","source":"espn","timestamp":"2027-01-02T15:22:00","home_prob":0.8353328628557986,"spread":-13.5,"over_under":225.5,"home_moneyline":-670.0,"away_moneyline":483.0,"game_id":null}
 {"game_date":"2027-01-02","home_team_abbr":"POR","away_team_abbr":"BOS","source":"polymarket","timestamp":"2027-01-02T15:22:00","home_prob":0.485,"spread":null,"over_under":null,"game_id":null}
 {"game_date":"2027-01-02","home_team_abbr":"POR","away_team_abbr":"BOS","source":"espn","timestamp":"2027-01-02T15:22:00","home_prob":0.49121458379090716,"spread":1.5,"over_under":222.5,"home_moneyline":-105.0,"away_moneyline":-113.0,"game_id":null}
+{"game_date":"2027-01-02","home_team_abbr":"CHA","away_team_abbr":"CLE","source":"polymarket","timestamp":"2027-01-02T15:37:28","home_prob":0.465,"spread":null,"over_under":null,"game_id":null}
+{"game_date":"2027-01-02","home_team_abbr":"PHX","away_team_abbr":"SAC","source":"espn","timestamp":"2027-01-02T15:37:28","home_prob":0.8358033905533638,"spread":-13.5,"over_under":225.5,"home_moneyline":-670.0,"away_moneyline":485.0,"game_id":null}
+{"game_date":"2027-01-02","home_team_abbr":"POR","away_team_abbr":"BOS","source":"polymarket","timestamp":"2027-01-02T15:37:28","home_prob":0.495,"spread":null,"over_under":null,"game_id":null}
