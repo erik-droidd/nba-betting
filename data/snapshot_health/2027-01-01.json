@@ -1,0 +1,102 @@
+{
+ "date": "2027-01-01",
+ "status": "HEALTHY",
+ "generated_at": "2027-01-02T05:16:04Z",
+ "summary": {
+  "games": 6,
+  "measured": 6,
+  "median_min": 3.21,
+  "max_min": 4.28,
+  "within_10": 6,
+  "post_tip_rows": 0,
+  "missing": 0,
+  "freeze_violations": 0,
+  "espn_ml_share": 1.0
+ },
+ "games": [
+  {
+   "date": "2027-01-01",
+   "game": "SAS@WAS",
+   "listed_tip": "2027-01-01T22:00Z",
+   "captures": 43,
+   "first_capture_h": 19.99,
+   "last_written_min": 4.08,
+   "last_observed_min": 4.08,
+   "post_tip_rows": 0,
+   "espn_rows": 40,
+   "espn_ml_rows": 40,
+   "freeze_violations": [],
+   "tip": "2027-01-01T22:10:36Z"
+  },
+  {
+   "date": "2027-01-01",
+   "game": "ORL@DET",
+   "listed_tip": "2027-01-02T00:30Z",
+   "captures": 55,
+   "first_capture_h": 22.5,
+   "last_written_min": 1.3,
+   "last_observed_min": 1.3,
+   "post_tip_rows": 0,
+   "espn_rows": 46,
+   "espn_ml_rows": 46,
+   "freeze_violations": [],
+   "tip": "2027-01-02T00:41:21Z"
+  },
+  {
+   "date": "2027-01-01",
+   "game": "LAC@TOR",
+   "listed_tip": "2027-01-02T00:30Z",
+   "captures": 49,
+   "first_capture_h": 22.52,
+   "last_written_min": 2.33,
+   "last_observed_min": 2.33,
+   "post_tip_rows": 0,
+   "espn_rows": 46,
+   "espn_ml_rows": 46,
+   "freeze_violations": [],
+   "tip": "2027-01-02T00:42:23Z"
+  },
+  {
+   "date": "2027-01-01",
+   "game": "PHI@MIL",
+   "listed_tip": "2027-01-02T01:00Z",
+   "captures": 56,
+   "first_capture_h": 22.98,
+   "last_written_min": 4.28,
+   "last_observed_min": 4.28,
+   "post_tip_rows": 0,
+   "espn_rows": 49,
+   "espn_ml_rows": 49,
+   "freeze_violations": [],
+   "tip": "2027-01-02T01:10:17Z"
+  },
+  {
+   "date": "2027-01-01",
+   "game": "DAL@HOU",
+   "listed_tip": "2027-01-02T01:30Z",
+   "captures": 60,
+   "first_capture_h": 23.5,
+   "last_written_min": 4.2,
+   "last_observed_min": 4.2,
+   "post_tip_rows": 0,
+   "espn_rows": 52,
+   "espn_ml_rows": 52,
+   "freeze_violations": [],
+   "tip": "2027-01-02T01:41:10Z"
+  },
+  {
+   "date": "2027-01-01",
+   "game": "BOS@UTA",
+   "listed_tip": "2027-01-02T02:30Z",
+   "captures": 61,
+   "first_capture_h": 24.49,
+   "last_written_min": 2.07,
+   "last_observed_min": 2.07,
+   "post_tip_rows": 0,
+   "espn_rows": 54,
+   "espn_ml_rows": 54,
+   "freeze_violations": [],
+   "tip": "2027-01-02T02:40:58Z"
+  }
+ ]
+}
